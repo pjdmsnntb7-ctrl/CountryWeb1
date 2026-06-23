@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogalerie Světa - ÁMOS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="app-container">
+        
+        <!-- HLAVNÍ STRÁNKA: GRID VLAJEK (3 VEDLE SEBE) -->
+        <section id="home-view" class="view active">
+            <div id="countries-grid" class="countries-grid">
+                <!-- Dynamicky plněno z JS (USA, CZ, Kanada) -->
+            </div>
+        </section>
+
+        <!-- DETAIL ZEMĚ -->
+        <section id="detail-view" class="view">
+            <header class="detail-header">
+                <button id="back-btn" class="btn-back">⬅ Zpět</button>
+                <h1 id="country-title">Název země</h1>
+            </header>
+            
+            <div class="detail-content">
+                <!-- Úvodní text o zemi (Zůstává nahoře) -->
+                <div class="main-info-card">
+                    <p id="main-gallery-desc">Popisek k zemi...</p>
+                </div>
+
+                <!-- Fotky se řadí čistě pod sebou bez miniatur -->
+                <div id="sub-photos-container" class="sub-photos-container">
+                    <!-- Dynamicky naskládané reálné fotky s textem -->
+                </div>
+            </div>
+        </section>
+
+        <!-- LIGHTBOX (ZOBRAZENÍ DETAILU FOTKY PŘES CELOU OBRAZOVKU) -->
+        <div id="lightbox-modal" class="modal-overlay">
+            <div class="lightbox-wrapper">
+                <button id="lightbox-close-btn" class="lightbox-close">✕</button>
+                <div class="lightbox-image-container">
+                    <img id="lightbox-img" src="" alt="Detail fotografie">
+                </div>
+                <div class="lightbox-caption">
+                    <p id="lightbox-text">Popisek fotky</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
